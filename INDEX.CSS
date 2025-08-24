@@ -1,0 +1,62 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    margin: 0 0;
+    font-family: "Ysabeau Office", sans-serif;
+}
+
+.hero {
+    background: linear-gradient( white, rgb(166, 166, 217) );
+    padding: 2em;
+}
+
+.container {
+    width: 100%;
+    max-width: 1128px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+.hero_text h1 {
+    font-size: 4rem;
+    text-align: center;
+    text-transform: uppercase;
+    font-size:rem
+}
+
+span {
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: 2px solid black;
+}
+
+dd {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
